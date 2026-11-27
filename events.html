@@ -1,212 +1,318 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Events</title>
 
     <!-- Bootstrap -->
     <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-        rel="stylesheet"
-    >
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
     <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
->
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
     <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
-        rel="stylesheet"
-    >
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <!-- Your stylesheet -->
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css" />
     <script src="https://equaticket.com/embed.js" async></script>
-</head>
-<body>
-
+  </head>
+  <body>
     <!-- Navigation -->
 
     <nav class="navbar navbar-expand-lg">
-        <div class="container">
-            <!-- Logo -->
-            <a class="navbar-brand" href="index.html">
-                <img src="./assets/logo.png" alt="Crawl Your Own Way Logo">
-            </a>
+      <div class="container">
+        <!-- Logo -->
+        <a class="navbar-brand" href="index.html">
+          <img src="./assets/logo.png" alt="Crawl Your Own Way Logo" />
+        </a>
 
-            <!-- Mobile Menu Button -->
-            <button
-                class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#mainNav"
-                aria-controls="mainNav"
-                aria-expanded="false"
-                aria-label="Toggle navigation"
-            >
-                <span class="navbar-toggler-icon"></span>
-            </button>
+        <!-- Mobile Menu Button -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
 
-            <!-- Navigation Links -->
-            <div class="collapse navbar-collapse" id="mainNav">
-                <ul class="navbar-nav mx-auto">
-                    <li class="nav-item">
-                        <a class="nav-link active" href="index.html">
-                            Home
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="events.html">
-                            Events
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="private-crawl.html">
-                            Private Crawls
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="about.html">
-                            About
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="gallery.html">
-                            Gallery
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">
-                            Contact
-                        </a>
-                    </li>
-                </ul>
-                <a href="events.html" class="btn nav-button">
-                    Book Now
-                </a>
-            </div>
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html"> Home </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="events.html"> Events </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="private-crawl.html"> Private Crawls </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html"> About </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html"> Gallery </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html"> Contact </a>
+            </li>
+          </ul>
+          <a href="events.html" class="btn nav-button"> Book Now </a>
         </div>
+      </div>
     </nav>
-
 
     <!-- Page Header -->
     <header class="page-header">
-        <div class="container text-center">
+      <div class="container text-center">
+        <p class="section-eyebrow">WHAT'S COMING UP</p>
 
-            <p class="section-eyebrow">WHAT'S COMING UP</p>
+        <h1>
+          Upcoming
+          <span class="script">Events.</span>
+        </h1>
 
-            <h1>
-                Upcoming
-                <span class="script">Events.</span>
-            </h1>
-
-            <p class="page-header-text">
-                Explore upcoming crawls, special events, and group experiences.
-                Some events are open for booking, while others are coming soon.
-            </p>
-
-        </div>
+        <p class="page-header-text">
+          Explore upcoming crawls, special events, and group experiences. Some events are open for
+          booking, while others are coming soon.
+        </p>
+      </div>
     </header>
-
 
     <!-- Events Section -->
 
     <main>
-        <!-- Events -->
-        <section class="upcoming__events">
-            <div class="container">
-                <div class="row">
-                    <div class="events">
-
-                        <!-- Thrift Crawl -->
-                        <div class="event">
-                            <!-- Ticketing Widget -->
-                                <div class="event__img">
-                                        <img class="thrift__img" src="./assets/gal-8.JPG" alt="Thrift store picture">
-                                </div>
-                                <div class="event__tikets">
-                                    <!-- Ticketing Widget -->
-                                        <div data-ticketing-widget data-org="crawl-your-own-way" data-event="thrift-crawl" data-event-id="997f812a-f8cf-4b7f-a1a2-812fe26e81c2"></div>
-                                    
-                                </div>
-                        </div>
-                        
-                        <!-- Bookstore Crawl -->
-                        <div class="event">
-                            <!-- Ticketing Widget -->
-                                <div class="event__img">
-                                        <img class="thrift__img" src="./assets/book-store-crawl.JPG" alt="Book store picture">
-                                </div>
-                                <div class="event__tikets">                                 
-                                <!-- Ticketing Widget -->
-                                    <div data-ticketing-widget data-org="crawl-your-own-way" data-event="book-store-crawl-copy" data-event-id="079f48ed-07de-4c2c-acde-ac1799001dad">
-                                        
-                                    </div>                              
-                                </div>
-                        </div>
-
-                        <div class="event">
-                        <!-- Ticketing Widget -->
-                            <div class="event__info">
-                                <h3 class="event__title">
-                                    About This Event
-                                </h3>
-                                <div class="event__list">
-                                    <p style="font-size: 16px;">We will explore SETX and find the best espresso martinis! From Hearsay's to Twin Peaks, our area has some AMAZING espresso Martinis and we will rate them all!</p>
-                                </div>
-                            </div>
-                            <div class="event__tikets">
-                              <!-- Ticketing Widget -->
-                                <div data-ticketing-widget data-org="crawl-your-own-way" data-event="galentines-espresso-martini" data-event-id="50e157e4-8151-4dbd-9a31-08344b9369de"></div>                                
-                            </div>
-                    </div>
-
+      <!-- Events -->
+      <section class="upcoming__events">
+        <div class="container">
+          <div class="row">
+            <div class="events">
+              <!-- November 28 - Thrift Crawl -->
+              <div class="event">
+                <div class="event__img">
+                  <img class="thrift__img" src="./assets/gal-8.JPG" alt="Thrift store picture" />
                 </div>
+                <div class="event__tikets">
+                  <!-- Ticketing Widget -->
+                  <div
+                    data-ticketing-widget
+                    data-org="crawl-your-own-way"
+                    data-event="thrift-crawl"
+                    data-event-id="997f812a-f8cf-4b7f-a1a2-812fe26e81c2"
+                  ></div>
+                </div>
+              </div>
+
+              <!-- December 4 - Shangri La & Hammered Honey Farms -->
+              <div class="event">
+                <div class="event__info">
+                  <h3 class="event__title">About This Event</h3>
+                  <div class="event__list">
+                    <p style="font-size: 16px">
+                      Join us for a festive adults-only evening filled with Christmas lights,
+                      delicious treats, and holiday cheer! Enjoy a beautiful stroll through Shangri
+                      La and a visit to Hammered Honey Farms for a tasting.
+                    </p>
+                    <h3>What's Included:</h3>
+                    <ul>
+                      <li>Chick-fil-A dinner</li>
+                      <li>Spiked hot chocolate & cookies</li>
+                      <li>One free tasting at Hammered Honey Farms</li>
+                      <li>Shangri La Christmas light stroll</li>
+                    </ul>
+                    <p><strong>Adults Only</strong></p>
+                    <p><strong>You MUST be able to walk through Shangri La.</strong></p>
+                  </div>
+                </div>
+                <div class="event__tikets">
+                  <div data-ticketing-widget data-org="crawl-your-own-way" data-event="shangri-la-hammered-honey-farms-crawl" data-event-id="bc6e13ee-9e41-4168-8e3b-b8966535d977"></div>
+                </div>
+              </div>
+
+              <!-- December 9 - Family PJ's Shangri La Stroll Crawl -->
+              <div class="event">
+                <div class="event__info">
+                  <h3 class="event__title">About This Event</h3>
+                  <div class="event__list">
+                    <p style="font-size: 16px">
+                      Put on your favorite Christmas pajamas and join us for a festive family
+                      stroll! We will meet in Beaumont before heading to Shangri La to enjoy the
+                      beautiful Christmas lights. On the way home, we will visit 1-2 neighborhoods
+                      to see even more holiday lights!
+                    </p>
+                    <h3>What's Included:</h3>
+                    <ul>
+                      <li>Chick-fil-A dinner</li>
+                      <li>Hot chocolate & cookies</li>
+                      <li>Shangri La stroll</li>
+                      <li>Neighborhood Christmas lights</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="event__tikets">
+                  <div data-ticketing-widget data-org="crawl-your-own-way" data-event="family-pj-s-shangri-la-stroll-crawl" data-event-id="4532ae3a-c5eb-436b-847d-b590c4c9cd8e"></div>
+                </div>
+              </div>
+
+              <!-- December 17 - Family Neighborhood Lights Crawl -->
+              <div class="event">
+                <div class="event__info">
+                  <h3 class="event__title">About This Event</h3>
+                  <div class="event__list">
+                    <p style="font-size: 16px">
+                      Bring the whole family and enjoy a magical evening exploring beautifully
+                      decorated neighborhoods and Christmas light displays! Enjoy dinner, sip on hot
+                      chocolate, snack on cookies, and make unforgettable holiday memories with your
+                      family.
+                    </p>
+                    <h3>What's Included:</h3>
+                    <ul>
+                      <li>Chick-fil-A dinner</li>
+                      <li>Hot chocolate & cookies</li>
+                      <li>Neighborhood Christmas lights</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="event__tikets">
+                 <div data-ticketing-widget data-org="crawl-your-own-way" data-event="family-neighborhood-lights-crawl" data-event-id="fcad8925-cb7e-4ef3-9ea6-0af849eb394f"></div>
+                </div>
+              </div>
+
+              <!-- December 18 - Houston River Oaks Crawl -->
+              <div class="event">
+                <div class="event__info">
+                  <h3 class="event__title">About This Event</h3>
+                  <div class="event__list">
+                    <p style="font-size: 16px">
+                      Join us for an adults-only holiday adventure through Houston's beautiful River
+                      Oaks neighborhood! Sip on spiked hot chocolate, enjoy cookies, and take in the
+                      spectacular Christmas light displays. We will also enjoy dinner at Cactus
+                      Jacks.
+                    </p>
+                    <h3>What's Included:</h3>
+                    <ul>
+                      <li>Spiked hot chocolate</li>
+                      <li>Cookies</li>
+                      <li>A ride through River Oaks</li>
+                      <li>Shared appetizers at dinner</li>
+                    </ul>
+                    <h3>What's Not Included:</h3>
+                    <ul>
+                      <li>Your dinner at Cactus Jacks</li>
+                    </ul>
+                    <p><strong>Adults Only</strong></p>
+                  </div>
+                </div>
+                <div class="event__tikets">
+                  <div data-ticketing-widget data-org="crawl-your-own-way" data-event="houston-river-oaks-crawl" data-event-id="c17f7231-4211-4328-96b8-2d1690afee26"></div>
+                </div>
+              </div>
+
+              <!-- February 6 - Galentine's Espresso Martini -->
+              <div class="event">
+                <div class="event__info">
+                  <h3 class="event__title">About This Event</h3>
+                  <div class="event__list">
+                    <p style="font-size: 16px">
+                      We will explore SETX and find the best espresso martinis! From Hearsay's to
+                      Twin Peaks, our area has some AMAZING espresso Martinis and we will rate them
+                      all!
+                    </p>
+                  </div>
+                </div>
+                <div class="event__tikets">
+                  <!-- Ticketing Widget -->
+                  <div
+                    data-ticketing-widget
+                    data-org="crawl-your-own-way"
+                    data-event="galentines-espresso-martini"
+                    data-event-id="50e157e4-8151-4dbd-9a31-08344b9369de"
+                  ></div>
+                </div>
+              </div>
+
+              <!-- February 20 - Jasper Thrift Crawl -->
+              <div class="event">
+                <div class="event__info">
+                  <h3 class="event__title">About This Event</h3>
+                  <div class="event__list">
+                    <p style="font-size: 16px">
+                      Join us for a full day of thrifting and treasure hunting! We will meet in
+                      Lumberton for breakfast before stopping at The Squirrel’s Nest in Silsbee.
+                      Then, we will head to Jasper for more shopping and lunch!
+                    </p>
+                    <h3>Event Details:</h3>
+                    <ul>
+                      <li>Breakfast in Lumberton</li>
+                      <li>Shopping at The Squirrel’s Nest</li>
+                      <li>Thrift shopping in Jasper</li>
+                      <li>Lunch in Jasper</li>
+                      <li>8:30 AM - 5:00 PM</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="event__tikets">
+                  <div data-ticketing-widget data-org="crawl-your-own-way" data-event="jasper-thrift-crawl" data-event-id="3215deb1-329f-4242-91e9-6779a2cc75fd"></div>
+                </div>
+              </div>
             </div>
-        </section>    
+          </div>
+        </div>
+      </section>
     </main>
 
     <!-- Footer -->
     <footer class="site-footer">
-        <div class="site-footer--wrapper">
-            <div class="col-lg-3">
-                <h4>Quick Links</h4>
-                <a href="index.html">Home</a>
-                <a href="events.html">Events</a>
-                <a href="private-crawl.html">Private Crawls</a>
-                <a href="about.html">About</a>
-                <a href="gallery.html">Gallery</a>
-                <a href="contact.html">Contact</a>
-            </div>
-            <div class="col-lg-4">
-                <h4>Let's Crawl</h4>
-
-                <div class="footer-location">
-                    <i class="bi bi-geo-alt-fill"></i>
-                    <span>Beaumont, Texas</span>
-                </div>
-
-                <div class="footer-socials">
-                    <a href="https://www.facebook.com/profile.php?id=61589463621613" target="_blank" aria-label="Facebook">
-                        <i class="bi bi-facebook"></i>
-                    </a>                    
-                     <p>Follow For Updates</p>                
-                </div>
-            </div>
+      <div class="site-footer--wrapper">
+        <div class="col-lg-3">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="events.html">Events</a>
+          <a href="private-crawl.html">Private Crawls</a>
+          <a href="about.html">About</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
         </div>
-        <div class="footer-bottom">
-            <p>
-                © 2026 Crawl Your Own Way. All rights reserved.
-            </p>
+        <div class="col-lg-4">
+          <h4>Let's Crawl</h4>
+
+          <div class="footer-location">
+            <i class="bi bi-geo-alt-fill"></i>
+            <span>Beaumont, Texas</span>
+          </div>
+
+          <div class="footer-socials">
+            <a
+              href="https://www.facebook.com/profile.php?id=61589463621613"
+              target="_blank"
+              aria-label="Facebook"
+            >
+              <i class="bi bi-facebook"></i>
+            </a>
+            <p>Follow For Updates</p>
+          </div>
         </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Crawl Your Own Way. All rights reserved.</p>
+      </div>
     </footer>
 
     <!-- Bootstrap JavaScript -->
-     
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
-</body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
 </html>
